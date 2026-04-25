@@ -1,0 +1,23 @@
+# 1. 定義一個任務清單
+tasks = [
+    "整理 Gmail 郵件", 
+    "分析資料庫數據", 
+    "發送 Telegram 通知", 
+    "備份 n8n 工作流", 
+    "產生 AI 摘要報告"
+]
+
+print("--- 自動化系統開始執行 ---")
+
+# 2. 使用 for 迴圈逐一讀取清單內容
+# enumerate 可以幫我們自動計算這是第幾個項目
+for index, task in enumerate(tasks, start=1):
+    print(f"正在執行第 {index} 項任務：[{task}]...")
+    
+    # 模擬處理過程（這裡可以想像是在執行一些邏輯）
+    status = "完成"
+    
+    print(f"✅ 狀態：{task} {status}")
+
+print("--------------------------")
+print(f"總共處理了 {len(tasks)} 項任務，系統關閉。")
